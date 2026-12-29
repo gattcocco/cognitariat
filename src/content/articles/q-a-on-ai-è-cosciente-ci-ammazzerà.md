@@ -3,7 +3,7 @@ title: Q+A on AI (è cosciente? ci ammazzerà?)
 bozza: false
 date: 2026-12-28
 autore: Editoriale
-excerpt: i quesiti più brucianti sull'AI cui risponde il guru di COGU
+excerpt: i quesiti più brucianti sull'AI cui risponde il brain-trust di COGU!
 copertina:
   file: /images/articoli/pasted-image-1798445946508.png
   alt: doom

@@ -3,7 +3,7 @@ title: il Trittico sull'AI di Bifo!
 bozza: false
 date: 2026-12-29
 autore: Editoriale
-excerpt: il noto filosofo bolognese Bifo aka Franco Berardi riconosce COG U come suo figlio legittimo in questo bruciante trilogo scritto dopo che siamo andati a trovare il teorico del cognitariato (e dell'autonomia creativa e diffusa, tradotto in 10 lingue, che potete leggere nei saggi per Nero e altrove, e regolarmente sul substack il Disertore)
+excerpt: il noto filosofo bolognese Bifo aka Franco Berardi riconosce COG U come suo figlio legittimo in questo bruciante trilogo scritto dopo che siamo andati a trovare il teorico del cognitariato (e dell'autonomia creativa e diffusa, tradotto in 10 lingue, che potete leggere nei saggi per Nero e altrove, e regolarmente sul substack il Disertore) nella sua città
 copertina:
   file: /images/articoli/pasted-image-1798546341807.png
   alt: bifo
@@ -29,7 +29,8 @@ Ma cosa vuole il cervello senza organi?
 Possiede una volontà? Se la volontà è capacità scegliere tra alternative definibili, allora sì, il cervello senza organi possiede una volontà.
 
 Possiamo supporre che la volontà dell’automa (cervello senza organi nelle sue articolazioni operative) sia sottomettere i cervelli incarnati sempre meno capaci di autoregolazione, o forse eliminare l’umano fautore del caos.
- 
+
+
 **Seconda riflessione tre generazioni e il costo dell’automa**
 
 Tre generazioni si avvicendano sulla scena del mondo. X, Y e Z.
@@ -53,7 +54,7 @@ Il **costo cognitivo** dell’Automa intelligente lo stanno già pagando cento m
  Il **costo politico** dell’Automa intelligente è la guerra permanente. Poiché i costi economici per la costruzione delle infrastrutture dell’AI non possono rientrare con l’abbonamento a ChatGPT soltanto il sistema militare pare in grado di sostenerli. Infatti le applicazioni dell’intelligenza sono la guerra, la distruzione, la devastazione dell’ambiente, il genocidio, la mutilazione di milioni di persone e così via. Se questa è intelligenza, non sarebbe meglio la stupidità?
 
 In verità l’intelligenza artificiale non procede senza un fenomeno complementare: la demenza naturale.
-  
+
 **Terza riflessione missione impossibile eppure indispensabile**
 
 Nel caso non ci piacesse la prospettiva dell’estinzione e della sottomissione all’automa, cosa possiamo fare a questo punto?
@@ -69,7 +70,7 @@ Siamo sinceri, si tratta di una missione quasi impossibile.
 Per questo abbiamo costituito un primo Nucleo di autonomizzazione del lavoro cognitivo (NALC), la cui missione è impossibile, o perlomeno assai improbabile.
 
 Ma siccome l’inevitabile per lo più non accade in quanto l’imprevedibile prevale, abbiamo pensato di organizzare il NALC, articolazione neurostrategica di COG U, sindacato per l'autorganizzazione sociale e culturale del soggetto cognitivo in Europa e nel mondo.
- 
+
 **E’ possibile la resistenza contro l’AI?**
 
 Varie forme di resistenza contro l’Automa si manifestano in molti luoghi del mondo:

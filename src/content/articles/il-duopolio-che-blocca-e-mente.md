@@ -3,7 +3,7 @@ title: Il duopolio che blocca e mente
 bozza: false
 date: 2026-12-21
 autore: Editoriale
-excerpt: Anthropic Delenda Est, dice Yann Lecunn perché i ricercatori dell'azienda non sono soggetti alle restrizioni a cui devono sottostare tutti gli altri, mentre Sam Altman è ormai diventato un rischio finanziario perché le entrate non crescono e nei clienti business la leadership è di Claude
+excerpt: Anthropic Delenda Est, dice Yann LeCun perché i ricercatori dell'azienda non sono soggetti alle restrizioni a cui devono sottostare tutti gli altri, mentre Sam Altman è ormai diventato un rischio finanziario perché le entrate non crescono e nei clienti business la leadership è di Claude
 copertina:
   file: /images/articoli/pasted-image-1797884045057.png
   alt: duel

@@ -5,7 +5,7 @@ date: 2026-12-30
 autore: Alex Foti
 excerpt: il chief strategist e co-founder di COGU si avventura nell'analisi di classe del cognitariato dopo un incontro illuminante a Bologna col mentore Bifo
 copertina:
-  file: /images/articoli/pasted-image-1798645316801.png
+  file: /images/articoli/pasted-image-1798909300227.png
   alt: round
 notaRedazione: ''
 ---
